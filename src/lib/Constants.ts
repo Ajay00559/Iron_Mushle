@@ -1,0 +1,17 @@
+const BASE_URl = `https://api.godemo.in/SuperAdmin/`;
+export const User_Login = `${BASE_URl}super/login`
+export const Get_All_Status = `${BASE_URl}departments/getAllStatus`
+export const Post_Update_Status = `${BASE_URl}departments/update-status`
+export const Post_Update_Password = `${BASE_URl}departments/updateLoginPass`
+export const Post_Enable = `${BASE_URl}departments/enable`
+export const Post_Disable = `${BASE_URl}departments/disable`
+export const Save_Slabs_With_Range = `${BASE_URl}slabs/saveSlabWithRange`
+export const Get_All_Slab = `${BASE_URl}slabs/getallslab`
+export const Update_Slab = `${BASE_URl}slabs/updateSlab`
+export const Soft_Delete = `${BASE_URl}slabs/softDelete`
+export const Total_Count = `${BASE_URl}contractor/count`
+export const Get_All_Bidders = `${BASE_URl}contractor/all`
+export const Get_All_Dept_User = `${BASE_URl}departmentUser/getAll`
+export const Get_All_Dept = `${BASE_URl}departments/all`
+export const Dept_User_Enable_Disable = `${BASE_URl}departmentUser/`
+export const Save_Country_Time_Zone = `${BASE_URl}/departments/create-timeZone`
